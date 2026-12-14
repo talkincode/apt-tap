@@ -14,9 +14,9 @@ cd "$REPO_ROOT"
 SUITE="stable"
 COMPONENT="main"
 ARCHES=(amd64 arm64 armhf)
-ORIGIN="scootship"
-LABEL="scootship apt-tap"
-DESCRIPTION="Shared apt repository for scootship org tools"
+ORIGIN="talkincode"
+LABEL="talkincode apt-tap"
+DESCRIPTION="Shared apt repository for talkincode org tools"
 
 SITE_DIR="$REPO_ROOT/site"
 DISTS_DIR="$SITE_DIR/dists/$SUITE"
