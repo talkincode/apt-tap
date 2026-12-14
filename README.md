@@ -25,6 +25,7 @@ sudo apt install scoot
 | Package | Source project |
 | --- | --- |
 | `scoot` | [talkincode/scoot](https://github.com/talkincode/scoot) — fast, <1 MB pure-static local AI agent CLI & TUI in pure Zig |
+| `scootlens` | [talkincode/scootlens](https://github.com/talkincode/scootlens) — programmable web runtime for AI agents (kernel daemon, CLI, MCP projection) |
 
 The table above is updated as each project starts publishing here; a package only shows
 up in the actual repository once its own release workflow has pushed a `.deb` into
